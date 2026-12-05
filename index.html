@@ -1,0 +1,700 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#260d18">
+
+  <title>Our Little Universe</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- BACKGROUND -->
+  <div class="ambient-bg"></div>
+  <div class="grain"></div>
+
+  <!-- MUSIC -->
+  <audio id="backgroundMusic" loop preload="auto">
+    <source src="assets/music/backsound.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- GLOBAL FLOWER EFFECT -->
+  <div id="flowerContainer" class="flower-container"></div>
+
+  <!-- ================================= -->
+  <!-- 01. SECRET PIN -->
+  <!-- ================================= -->
+
+  <section class="page active" id="pinPage">
+
+    <div class="pin-wrapper">
+
+      <div class="small-flower">✿</div>
+
+      <p class="eyebrow">A LITTLE SECRET FOR YOU</p>
+
+      <h1 class="pin-title">Date Us</h1>
+
+      <p class="pin-description">
+        Some memories are worth keeping forever.
+        Enter our special date to continue.
+      </p>
+
+      <div class="pin-dots" id="pinDots">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <div class="pin-error" id="pinError"></div>
+
+      <div class="keypad">
+
+        <button class="key" data-number="1">1</button>
+        <button class="key" data-number="2">2</button>
+        <button class="key" data-number="3">3</button>
+
+        <button class="key" data-number="4">4</button>
+        <button class="key" data-number="5">5</button>
+        <button class="key" data-number="6">6</button>
+
+        <button class="key" data-number="7">7</button>
+        <button class="key" data-number="8">8</button>
+        <button class="key" data-number="9">9</button>
+
+        <button class="key key-empty" disabled></button>
+        <button class="key" data-number="0">0</button>
+        <button class="key key-delete" id="deletePin">
+          ⌫
+        </button>
+
+      </div>
+
+      <p class="pin-footer">
+        MADE WITH LOVE, JUST FOR YOU
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================================= -->
+  <!-- 02. WELCOME -->
+  <!-- ================================= -->
+
+  <section class="page" id="welcomePage">
+
+    <div class="welcome-wrapper">
+
+      <p class="eyebrow">A LITTLE SURPRISE AWAITS</p>
+
+      <h1 class="welcome-title">
+        Hello, My Favorite Person.
+      </h1>
+
+      <p class="welcome-description">
+        I made something special for you.
+        Are you ready to open it?
+      </p>
+
+      <div class="gift-area" id="giftArea">
+
+        <div class="gift-sparkles">
+          <span>✦</span>
+          <span>✧</span>
+          <span>✦</span>
+          <span>✧</span>
+        </div>
+
+        <div class="gift-box" id="giftBox">
+
+          <div class="gift-lid" id="giftLid">
+            <div class="gift-ribbon"></div>
+            <div class="gift-bow"></div>
+          </div>
+
+          <div class="gift-body">
+            <div class="gift-ribbon vertical"></div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <button class="primary-button" id="openGift">
+        Open Your Surprise
+        <span>♡</span>
+      </button>
+
+      <p class="gift-hint">
+        A little gift, filled with love.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================================= -->
+  <!-- 03. OUR LOVE STORY -->
+  <!-- ================================= -->
+
+  <section class="page content-page" id="storyPage">
+
+    <div class="section-container">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">CHAPTER ONE</p>
+
+        <h1>Our Love Story</h1>
+
+        <p class="handwriting">
+          Little Story, Big Feelings
+        </p>
+
+        <div class="heading-decoration">✿</div>
+
+      </div>
+
+
+      <div class="story-list">
+
+        <article class="story-card">
+
+          <span class="story-number">01</span>
+
+          <h2>When We First Met</h2>
+
+          <p>
+            Awalnya kita ketemuu di roblox, di kenalin sma seseorang yg ga pernah kita sangka bakall jadi awal dari cerita kitaa.
+            dari situu kita mulai lanjut ngibrol lewat discord, tiktok, instagram, sampee akhirnya tukeraan no whatsapp.
+            lucuuu banget kalaau di inget² laagi, dari yang awalnya cuma kenal dari game, ternyta bisa sampe sejauh ini.
+          </p>
+
+        </article>
+
+
+        <article class="story-card">
+
+          <span class="story-number">02</span>
+
+          <h2>Our First Conversation</h2>
+
+          <p>
+            Kalau inget obrolaan pertmaa kitaa, lucuu banget jir, awalnya bahas game, mauu main roblox mao apa, terus akhirnya tukeran discord.
+            nah dari discord inii kita mulai ngobrol lebih banyak lagi, bahkan baru sehari kenal aku udah cerita panjang lebar tentang masa laluu akuu. terus keren nya kamu mau dengerin cerita aku anjir dari awal sampe akhir.
+            ntah kenapa dari awal deket aku udh ngerasa nyaman buat cerita banyak ke kamu, pdahak waktu itu kita baru kenal.
+          </p>
+
+        </article>
+
+
+        <article class="story-card">
+
+          <span class="story-number">03</span>
+
+          <h2>The Moment We Became Us</h2>
+
+          <p>
+            After beberapa minggu kenal, makin deket, dan hampir setiap hari komunikasi, aku mulai sadar kalau ternyata aku punya perasaan smaa kmu.
+            tapi waktu itu aku masi ragu buat ngomong ke kamuu, smpe akhirnya akuu cerita lagi tentang masa lalu aku, terus dari obrolan itu kita malah bahas tentang panggilan "seng".
+            long story short, kamu akhirnya bilang kalau kamu baper sma aku, dari situ kita mulai sma2 jujur tentang perasaan kita masing², teruuss akhirnya kamu ngungkapin perasaan kamu ke aku.
+            and here we are, officially becoming us.
+          </p>
+
+        </article>
+
+
+        <article class="story-card">
+
+          <span class="story-number">04</span>
+
+          <h2>Our Favorite Memories</h2>
+
+          <p>
+            Kalah ditanyaa apa kenangan favorite akuu selama sma kmu, kayanyaa aku ga bisaa cuman nyebutin satu.
+            karna hampir semua hari aku yang ada kamunya selalu punga cerita sendiri buat aku. walaupun kita LDR dan belum bisa selalu ada di tempat yg sma, semua hal yang kita lakuin tetep punya makna tersendiri. ntah itu telpon sampe lupa waktu, VC ngobrolin hal random, saling cerita tentang hari masing², atau sekedar nemenin satu sma lain.
+            mungkin buat orang lain itu hal biasa, tapi buat aku semuanya punya tempat tersendiri.
+            and honestly, im happy to have you in my days.
+          </p>
+
+        </article>
+
+
+        <article class="story-card">
+
+          <span class="story-number">05</span>
+
+          <h2>Things I Love About You</h2>
+
+          <p>
+            Ada banyak hal dari kamu yang bikin aku nyaman dan semakin suka sma kmu. aku suka cara kamu memperlakukan aku, dan gimana kamu selalu bisa bikin aku ngerasa di perhatiin, dan ngerasa aman.
+            kamu dewasa, bisa mengayomi aku, dan selalu berusaha bimbing aku jadi pribadi yang lebih baik. hal² kecil tentang aku pun ga luput dari perhatian kamu.
+            cara kamu memperlakukan aku, perhatian² sederhana yang kmu kasih, semuanya punya arti tersendiri buat aku. mungkin keliatan nya sederhana, tapi justru dari hal² itu aku makin jatuh hati sama kamu
+            sometimes i wonder how lucky i am ti have met you, im guneinely grateful that i got to know you and be the person you call yours.
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="section-ending">
+        <span>♡</span>
+        <p>And this is only the beginning...</p>
+      </div>
+
+      <button class="primary-button next-page">
+        Continue Our Story →
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================================= -->
+  <!-- 04. OUR MEMORIES -->
+  <!-- ================================= -->
+
+  <section class="page content-page" id="memoriesPage">
+
+    <div class="section-container">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">LITTLE PIECES OF FOREVER</p>
+
+        <h1>Our Memories</h1>
+
+        <p class="handwriting">
+          Every picture tells a story.
+        </p>
+
+      </div>
+
+
+      <div class="memory-grid">
+
+        <div class="memory-card">
+          <div class="memory-photo">
+            <img src="assets/images/memory-1.jpg" alt="Our memory 1">
+          </div>
+          <p>Our little moment ♡</p>
+        </div>
+
+        <div class="memory-card">
+          <div class="memory-photo">
+            <img src="assets/images/memory-2.jpg" alt="Our memory 2">
+          </div>
+          <p>A day to remember</p>
+        </div>
+
+        <div class="memory-card">
+          <div class="memory-photo">
+            <img src="assets/images/memory-3.jpg" alt="Our memory 3">
+          </div>
+          <p>My favorite memory</p>
+        </div>
+
+        <div class="memory-card">
+          <div class="memory-photo">
+            <img src="assets/images/memory-4.jpg" alt="Our memory 4">
+          </div>
+          <p>Just you and me</p>
+        </div>
+
+        <div class="memory-card">
+          <div class="memory-photo">
+            <img src="assets/images/memory-5.jpg" alt="Our memory 5">
+          </div>
+          <p>Forever in my heart</p>
+        </div>
+
+        <div class="memory-card">
+          <div class="memory-photo">
+            <img src="assets/images/memory-6.jpg" alt="Our memory 6">
+          </div>
+          <p>A beautiful memory</p>
+        </div>
+
+      </div>
+
+
+      <div class="section-ending">
+        <p>Six pictures, countless feelings.</p>
+        <span>♡</span>
+      </div>
+
+      <button class="primary-button next-page">
+        Next Chapter →
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================================= -->
+  <!-- 05. HAPPY ANNIVERSARY -->
+  <!-- ================================= -->
+
+  <section class="page content-page" id="anniversaryPage">
+
+    <div class="section-container anniversary-container">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">A YEAR OF US</p>
+
+        <h1>Happy Anniversary</h1>
+
+        <p class="handwriting">
+          Happy Our First Anniversary, Sayang.
+        </p>
+
+        <div class="anniversary-flower">✿</div>
+
+      </div>
+
+
+      <article class="anniversary-letter">
+
+        <p>
+          Hari ini mungkin cumn satu tnggal yg bertmbah di kalender, tpi buat aku, satu tahun ini punya arti yg jauh lbih besar dari sekedar angka. selama satu taun ini aku belajar banyak hal tentang "cinta", tentang sabar memahami seseorang, dan tentang gimana rasanya sayang sma seseorang yg ga selalu bisa ada di smping aku, tapi keberadaan kmu bgtu brrti di hidup aku.
+        </p>
+
+        <p>
+          kalau di tanya apa yg paling akuu syukurin di tahun ini, jawaban nyaa "kamu". hubungan kita, obrolan kita, bahkan hal² kecil yg mungkin kmu ga sadar trnyta berrti bngt buat aku. aku ga prnh nyangka orng yg awalnya cmn aku kenal, bisa jdi orng yg paling aku sayang, yg nmanya slu punya tmpat di doa2 aku, dan yg kehadiran nya bisa mengubah bnyk hal di diri aku.
+        </p>
+
+        <p>
+          aku tau hubungan kita bukn hubungan yg selalu indah setiap saat. ada jarak, ada waktu yg ga sama, ada keadaan yg kadang ga bisa kita kendaliin. mungkin ada hari² ketika kita lgi sma² cape, wktu keadaan ga sesuai hrapan kita, atau wakttu kita hrus nhan kemauan kita untuk ketemu. tpi di tngah2 semua itu, aku masi disini, dengan perasaan yg sma, bhkan semakin besar dari hari ke hari.
+        </p>
+
+        <p>
+          aku ga tau bkal kaya apa perjalnan kita kedepan nya, ga ada yg bisa janjiin kalau smuanya bakal selalu baik² aja, atau klau kita ga akan prnh ada di hal² sulit lagi. tapi aku berharap bgt, waktu nanti ada hari yg ga mudah buat kira, kita ga lupa alasan knpa kita mulai semuanya. aku berharap kita ttep saling milih bukan hnya ktika kita perlu lbih banyak mngerti, mengalah, mendengarkan, dan memperbaiki diri.
+        </p>
+
+        <p>
+          aku juga mau kamu tau kalau aku ga cumn mau jadi orang yg kamu sayangin, tapi juga orng yg bisa bikin kamu ngerasa tenang. orng yg bisa kamu crtain bnyak hal, yg bisa dngerin kmu tnpa ngejudge (asal bukn tntng cewe lain), yg ikut seneng wktu kmu bahagia, dan yg selalu dukung kamu untuk jdi versi terbaik dari diri kmu sndri.
+        </p>
+
+        <p>
+          thankkyouu karna udh jdi bagian dari hidup aku selama setaun ini, terimakasii untuk segalaa perhatian kamu, kasih sayanh, waktu, usaha, dan banyak hal2 lain nya yg kamu kasih. terimakasii karna udh buat aku ngerasaun banyak hal yg mungkin sbelum nya ga pernah aku rasain. kalau ada hal yg masi kurang dari aku, kalau ada kata2 aku atau sikap aku yg pernah nyakitin kamu, aku minta maaf. kita belajar, tumbuh, dan jadi lebih baik ya untuk kita berdua.
+        </p>
+
+        <p>
+          mungkin kata² ini ga cukup untuk gambarin betapa berartinya kmu di hidup aku, tapi aku hrap kamu bisa rasain ketulusan di setiap kata dan kalimatnya. aku sayang sma kmu, bukan cumn untuk hari ini. bukan cuma krna kita lagi ngerayain 1 taun kita, tapi krnaa aku emang ngehargain kmu di dalem hidup aku.
+        </p>
+
+        <p>
+          happy one year to us. semoga satu taun ini bukan jdi sesuatu yg cumn kita kenang, tpi jdi awal dri banyak hal baik yg masi nunggu kita, semoga kita bisa terus tumbuh, terus belajar, dan terus nemuin alasan untuk bersyukur krna pernah dan masi sling memiliki tmpat dalam kehidupan masing².
+        </p>
+
+        <p>
+          i hope someday, when we look back at this first year. we'll be proud that we made it through, and that we never stopped trying to understand each other.
+        </p>
+
+        <div class="letter-signature">
+          <p>With all my love,</p>
+          <span>♡</span>
+        </div>
+
+      </article>
+
+
+      <button class="primary-button next-page">
+        There's More For You →
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================================= -->
+  <!-- 06. OUR MAP -->
+  <!-- ================================= -->
+
+  <section class="page content-page" id="mapPage">
+
+    <div class="section-container">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">SOMEWHERE BETWEEN US</p>
+
+        <h1>Our Little Distance</h1>
+
+        <p class="handwriting">
+          Two places, one heart.
+        </p>
+
+      </div>
+
+
+      <div class="map-frame">
+
+        <img
+          src="assets/images/our-map.jpg"
+          alt="Our special map"
+        >
+
+      </div>
+
+
+      <div class="map-quote">
+
+        <span class="quote-decoration">“</span>
+
+        <p>
+          semoga jarak yang terbentang ini,
+          segera mereda merubah rindu yang meradang ini,
+          jadi kabar bahagia
+        </p>
+
+        <span class="quote-decoration closing">”</span>
+
+      </div>
+
+
+      <button class="primary-button next-page">
+        Continue →
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================================= -->
+  <!-- 07. LOVE LETTERS -->
+  <!-- ================================= -->
+
+  <section class="page content-page" id="lettersPage">
+
+    <div class="section-container">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">WORDS FROM MY HEART</p>
+
+        <h1>Love Letters</h1>
+
+        <p class="handwriting">
+          A little something, just for you.
+        </p>
+
+      </div>
+
+
+      <div class="letters-grid">
+
+        <button class="letter-envelope" data-letter="0">
+          <span class="envelope-icon">💌</span>
+          <span>Open me</span>
+        </button>
+
+        <button class="letter-envelope" data-letter="1">
+          <span class="envelope-icon">✉</span>
+          <span>A little note</span>
+        </button>
+
+        <button class="letter-envelope" data-letter="2">
+          <span class="envelope-icon">♡</span>
+          <span>For my love</span>
+        </button>
+
+        <button class="letter-envelope" data-letter="3">
+          <span class="envelope-icon">🌷</span>
+          <span>One more thing</span>
+        </button>
+
+      </div>
+
+
+      <div class="letter-modal" id="letterModal">
+
+        <div class="letter-modal-content">
+
+          <button class="close-modal" id="closeLetter">
+            ×
+          </button>
+
+          <span class="modal-flower">✿</span>
+
+          <p class="eyebrow">A LETTER FOR YOU</p>
+
+          <h2 id="letterTitle">My Dearest</h2>
+
+          <p id="letterMessage"></p>
+
+          <span class="modal-heart">♡</span>
+
+        </div>
+
+      </div>
+
+
+      <button class="primary-button next-page">
+        One Last Thing →
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================================= -->
+  <!-- 08. REASONS I LOVE YOU -->
+  <!-- ================================= -->
+
+  <section class="page content-page" id="reasonsPage">
+
+    <div class="section-container">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">A THOUSAND LITTLE REASONS</p>
+
+        <h1>Reasons I Love You</h1>
+
+        <p class="handwriting">
+          If only words could tell them all.
+        </p>
+
+      </div>
+
+
+      <div class="reasons-list">
+
+        <div class="reason-card">
+          <span>01</span>
+          <p>The way you make me feel safe.</p>
+          <span>♡</span>
+        </div>
+
+        <div class="reason-card">
+          <span>02</span>
+          <p>Your patience and understanding.</p>
+          <span>♡</span>
+        </div>
+
+        <div class="reason-card">
+          <span>03</span>
+          <p>The way you listen to my stories.</p>
+          <span>♡</span>
+        </div>
+
+        <div class="reason-card">
+          <span>04</span>
+          <p>Your little efforts that mean so much.</p>
+          <span>♡</span>
+        </div>
+
+        <div class="reason-card">
+          <span>05</span>
+          <p>Simply because you're you.</p>
+          <span>♡</span>
+        </div>
+
+      </div>
+
+
+      <div class="section-ending">
+        <p>And a million more reasons...</p>
+        <span>♡</span>
+      </div>
+
+
+      <button class="primary-button next-page">
+        Let's Dream Together →
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================================= -->
+  <!-- 09. FUTURE TOGETHER -->
+  <!-- ================================= -->
+
+  <section class="page content-page" id="futurePage">
+
+    <div class="section-container">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">OUR TOMORROWS</p>
+
+        <h1>Future Together</h1>
+
+        <p class="handwriting">
+          A thousand dreams, one destination.
+        </p>
+
+      </div>
+
+
+      <div class="future-intro">
+
+        <div class="future-symbol">∞</div>
+
+        <p>
+          I don't know exactly what tomorrow holds,
+          but I hope I get to discover it with you.
+        </p>
+
+      </div>
+
+
+      <div class="future-cards">
+
+        <article class="future-card">
+          <span>01</span>
+          <h2>More Memories</h2>
+          <p>
+            More laughter, more stories,
+            and more beautiful moments together.
+          </p>
+        </article>
+
+        <article class="future-card">
+          <span>02</span>
+          <h2>Close The Distance</h2>
+          <p>
+            Someday, no more counting days
+            until we can finally meet.
+          </p>
+        </article>
+
+        <article class="future-card">
+          <span>03</span>
+          <h2>Growing Together</h2>
+          <p>
+            Learning, understanding,
+            and becoming better together.
+          </p>
+        </article>
+
+        <article class="future-card">
+          <span>04</span>
+          <h2>Forever And Always</h2>
+          <p>
+            Choosing each other through
+ 
